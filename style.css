@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+  text-transform: capitalize;
+}
+.logo {
+  float: left;
+}
+.nav,
+li {
+  float: left;
+}
+.search-input {
+  float: right;
+}
+h2 {
+  font-size: 28px;
+}
+.search-input input {
+  border: none;
+  background-color: #ccc0ab;
+  text-align: center;
+  padding: 10px 0px;
+  border-radius: 20px;
+  margin-top: 5px;
+}
+.search-input input::placeholder {
+  color: black;
+}
+a {
+  text-decoration: none;
+  color: blue;
+  font-size: 20px;
+  font-weight: bold;
+}
+li {
+  margin-left: 150px;
+  list-style: none;
+  padding: 10px 15px;
+  border-radius: 20px;
+  transition: 0.5s;
+}
+li:hover {
+  background-color: #ccc0ab;
+}
+header {
+  margin: 15px 30px;
+}
+
+.clear {
+  clear: both;
+}
+
+figure img {
+  width: 550px;
+}
+figure,
+.content {
+  float: left;
+}
+
+.content {
+  margin-top: 200px;
+  margin-left: 50px;
+  line-height: 60px;
+}
+
+.myInp input {
+  border: none;
+  border-bottom: 1px solid;
+  padding: 5px 40px;
+}
+
+button {
+  padding: 15px 20px;
+  border: none;
+  border-radius: 20px;
+  background-color: #cfa78d;
+  color: white;
+  transition: 0.5s;
+}
+
+button:hover {
+  background-color: transparent;
+  color: #cfa78d;
+  border: 1px solid #cfa78d;
+}
+
+footer {
+  padding: 15px 30px;
+  background-color: black;
+  height: 155px;
+  line-height: 30px;
+  color: white;
+}
+
+.contact {
+  float: left;
+  margin-left: 20px;
+}
+.QR img {
+  margin-left: 100px;
+}
+
+.float-r {
+  float: right;
+}
